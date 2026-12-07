@@ -3,6 +3,7 @@
 **Creador de Producto Digital & Desarrollo de Software con IA · Integraciones, VPS & Infraestructura IT**  
 Fundador de [**MKS Soluciones Tecnológicas**](https://soltecmks.com) · San Luis, Argentina (Disponible Remoto y Presencial)
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-maknas--san.github.io-2ca2f2?style=flat-square&logo=githubpages&logoColor=white)](https://maknas-san.github.io)
 [![Web](https://img.shields.io/badge/Web-soltecmks.com-0f172a?style=flat-square&logo=google-chrome&logoColor=38bdf8)](https://soltecmks.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Oreste%20Daniel%20Baudino-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soltecmks)
 [![Email](https://img.shields.io/badge/Email-contacto%40soltecmks.com-10b981?style=flat-square&logo=gmail&logoColor=white)](mailto:contacto@soltecmks.com)
